@@ -2,7 +2,7 @@ Welcome to the MultiPlug.Ext.Thm.Default2016 wiki!
 
 This is the 2016 default theme for the [MultiPlug .Net Edge Computing Platform](https://www.multiplug.app)
 
-* [Screenshots](https://github.com/British-Systems/MultiPlug.Ext.Thm.Default2016/issues/24)
+* [Screenshots](https://github.com/British-Systems/MultiPlug.Ext.Thm.Default2016/issues/24#issuecomment-2773709638)
 * [Open Issues](https://github.com/British-Systems/MultiPlug.Ext.Thm.Default2016/issues)
 * [Version Releases](https://github.com/British-Systems/MultiPlug.Ext.Thm.Default2016/releases)
 
